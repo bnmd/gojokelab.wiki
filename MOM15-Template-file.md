@@ -1,5 +1,3 @@
-# 📝 Minutes of Meeting
-
 ## 📅 Date: [YYYY-MM-DD]  
 ## 🕒 Time: [Start Time] - [End Time]  
 ## 📍 Location: [Meeting Venue / Online]  
